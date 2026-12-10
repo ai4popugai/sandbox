@@ -1,0 +1,4 @@
+python-dotenv
+aisuite[openai,mcp]  # mcp: aisuite 0.2.0 crashes on dict tool schemas without it
+requests
+qrcode[pil]
